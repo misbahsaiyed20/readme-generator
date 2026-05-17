@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>README Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>README Generator</h1>
+
+        <input type="text" id="projectName" placeholder="Project Name">
+
+        <textarea id="projectDescription" placeholder="Project Description"></textarea>
+
+        <input type="text" id="techStack" placeholder="Tech Stack (HTML, CSS, JavaScript)">
+
+        <div class="buttons">
+
+            <button id="generateBtn">
+                Generate README
+            </button>
+
+            <button id="copyBtn">
+                Copy README
+            </button>
+
+            <button id="downloadBtn">
+                Download README
+            </button>
+
+            <button id="themeBtn">
+                Toggle Dark Mode
+            </button>
+
+        </div>
+
+        <p id="copiedMessage"></p>
+
+        <div id="preview"></div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
